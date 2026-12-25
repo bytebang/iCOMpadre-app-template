@@ -42,4 +42,12 @@ mkdocs build --strict
 
 The GitHub Actions workflow performs this documentation build, assembles the SD-card folder, and publishes it as the **`sdcard-<repository-name>`** artifact. Download the artifact from a successful workflow run and extract its contents to the SD card root.
 
-For app behavior and the `main.lua` start mechanism, see the [iCOMpadre PROGRAM mode documentation](https://github.com/bytebang/iCOMpadre/blob/main/docs/operating-modes/program.md).
+## Documentation
+
+The documentation of iCOMpadre is on the SD card which comes with the device:
+
+- `docs/operating-modes/program.html`: how apps are served, how a page stores files and how `main.lua` is started
+- `docs/operating-modes/run.html`: the Lua functions for the radio, the pins and the SD card
+- `AGENTS.md`: the entry point for AI assistants
+
+Online you find the [help of iCOMpadre Studio](https://bytebang.github.io/iCOMpadre-studio/studio/docs/blocks.html), which shows the Lua code of every block, and [an introduction to iCOMpadre](https://bytebang.at/icompadre/).
