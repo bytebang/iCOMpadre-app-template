@@ -51,3 +51,7 @@ The documentation of iCOMpadre is on the SD card which comes with the device:
 - `AGENTS.md`: the entry point for AI assistants
 
 Online you find the [help of iCOMpadre Studio](https://bytebang.github.io/iCOMpadre-studio/studio/docs/blocks.html), which shows the Lua code of every block, and [an introduction to iCOMpadre](https://bytebang.at/icompadre/).
+
+## License
+
+The template is licensed under [MIT-0](LICENSE): use it for your own apps without any conditions. Your app belongs to you. Replace the `LICENSE` file with the license you want for your app.
